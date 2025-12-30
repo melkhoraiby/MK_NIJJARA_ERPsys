@@ -1,0 +1,5 @@
+ALLOC_ID,Source_TXN_ID,PRJ_ID,Period_Key,Period_Start,Period_End,Ratio,Alloc_Amount,Alloc_Basis_ID,Alloc_Basis_Qty,Alloc_Basis_Total,Alloc_Run_ID,Alloc_Status_ID,Notes,Created_At,Created_By,Updated_At,Updated_By
+كود التوزيع,كود العملية,كود المشروع,مفتاح الفترة,بداية الفترة,نهاية الفترة,النسبة,مبلغ التوزيع,أساس التوزيع,أساس (كمية),إجمالي الأساس,كود دفعة التوزيع,حالة التوزيع,ملاحظات,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+التوزيعات,ربط,المشروع,التوزيعات,التوزيعات,التوزيعات,التوزيعات,التوزيعات,التوزيعات,التوزيعات,التوزيعات,التوزيعات,الحالة,ملاحظات,النظام,النظام,النظام,النظام
+AutoG.ALLOC_T,"Search|FIN_Transactions.(TXN_ID, Amount)_T","Search|PRJ_Projects.(PRJ_ID, PRJ_Name_AR)_T",String_F,Date_T,Date_T,Number_F,Number_T,Dropdown|DDL_ALLOC_BASIS_F,Number_F,Number_F,String_F,Dropdown|DDL_ALLOC_STATUS_T,String_F,DateTime_T,AutoC.Actor_T,DateTime_F,AutoC.Actor_F
+SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,HIDE,SHOW,HIDE,HIDE,HIDE,HIDE,SHOW,SHOW,HIDE,HIDE,HIDE,HIDE

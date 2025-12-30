@@ -1,0 +1,5 @@
+INV_ID,CLI_Search,CLI_ID,PRJ_Search,PRJ_ID,Issue_Date,Due_Date,Total_Amount,Total_Paid,Balance_Amount,INV_Status,Notes,Created_At,Created_By,Updated_At,Updated_By
+كود الفاتورة,بحث العميل,كود العميل,بحث المشروع,كود المشروع,تاريخ الإصدار,تاريخ الاستحقاق,الإجمالي,المدفوع,المتبقي,حالة الفاتورة,ملاحظات,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+الفواتير,العميل,العميل,المشروع,المشروع,الفواتير,الفواتير,مبالغ,مبالغ,مبالغ,الحالة,ملاحظات,النظام,النظام,النظام,النظام
+AutoG.INV_T,"Search|PRJ_Clients.(CLI_ID, CLI_Name_AR, CLI_Name_EN)_T",AutoP.PRJ_Clients.CLI_ID_T,"Search|PRJ_Projects.(PRJ_ID, PRJ_Name_AR, PRJ_Name_EN)_F",AutoP.PRJ_Projects.PRJ_ID_F,Date_T,Date_F,Number_T,Number_F,Number_F,Dropdown|DDL_INV_STATUS_T,String_F,DateTime_T,AutoC.Actor_T,DateTime_F,AutoC.Actor_F
+SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,,HIDE,HIDE,HIDE,HIDE

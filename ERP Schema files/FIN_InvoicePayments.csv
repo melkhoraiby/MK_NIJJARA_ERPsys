@@ -1,0 +1,5 @@
+PAY_ID,INV_ID,Pay_Date,Amount,Pay_Method,PAY_Status,Notes,Created_At,Created_By,Updated_At,Updated_By
+كود الدفع,كود الفاتورة,تاريخ الدفع,المبلغ,طريقة الدفع,حالة الدفع,ملاحظات,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+مدفوعات الفواتير,ربط,مدفوعات الفواتير,مدفوعات الفواتير,مدفوعات الفواتير,الحالة,ملاحظات,النظام,النظام,النظام,النظام
+AutoG.PAY_T,Search|FIN_Invoices.(INV_ID)_T,Date_T,Number_T,Dropdown|DDL_PAY_METHOD_T,Dropdown|DDL_PAY_STATUS_T,String_F,DateTime_T,AutoC.Actor_T,DateTime_T,AutoC.Actor_T
+SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,,HIDE,HIDE,HIDE,HIDE

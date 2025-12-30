@@ -1,0 +1,5 @@
+PERM_ID,ROLE_ID,MODULE_KEY,RESOURCE_KEY,ACTION_KEY,IS_ALLOWED,SCOPE_LEVEL,DynamicDDs_AR,Perm_Notes,Created_At,Created_By,Updated_At,Updated_By
+معرّف التصريح,معرّف الدور,الموديول,المورد/الشاشة,الإجراء,مسموح؟,النطاق,اسم عربي لقائمة ديناميكية,ملاحظات,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+الهوية,الدور,التصاريح,التصاريح,التصاريح,التصاريح,التصاريح,التصاريح,ملاحظات,سجلات النظام,سجلات النظام,سجلات النظام,سجلات النظام
+AutoG.PERM_T,DynamicDD|SYS_Roles_T,Dropdown|DDL_MODULE_KEY_T,String_F,Dropdown|DDL_ACTION_KEY_T,Boolean_T,Dropdown|DDL_SCOPE_LEVEL_F,String_F,String_F,DateTime_T,AutoC.Actor_T,DateTime_F,AutoC.Actor_F
+HIDE,SHOW,SHOW,HIDE,SHOW,SHOW,HIDE,HIDE,HIDE,HIDE,HIDE,HIDE,HIDE

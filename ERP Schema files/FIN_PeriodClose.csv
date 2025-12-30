@@ -1,0 +1,5 @@
+Close_ID,Period_Month,Closed_Flag,Closed_At,Closed_By,Notes,Created_At,Created_By,Updated_At,Updated_By
+كود الإقفال,شهر الإقفال,تم الإقفال,وقت الإقفال,بواسطة,ملاحظات,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+إقفال الفترات,إقفال الفترات,إقفال الفترات,إقفال الفترات,إقفال الفترات,ملاحظات,النظام,النظام,النظام,النظام
+AutoG.CLOSE_T,String_T,Boolean_T,DateTime_F,String_F,String_F,DateTime_T,AutoC.Actor_T,DateTime_T,AutoC.Actor_T
+SHOW,SHOW,SHOW,,,,HIDE,HIDE,HIDE,HIDE

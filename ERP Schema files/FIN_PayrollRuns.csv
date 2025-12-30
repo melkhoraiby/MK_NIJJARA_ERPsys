@@ -1,0 +1,5 @@
+Run_ID,Period_Month,Run_Status,Approved_At,Notes,Created_At,Created_By,Updated_At,Updated_By
+كود المسير,شهر المسير,حالة المسير,وقت الاعتماد,ملاحظات,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+المرتبات,المرتبات,الحالة,الاعتماد,ملاحظات,النظام,النظام,النظام,النظام
+AutoG.PRUN_T,String_T,Dropdown|DDL_PAYROLL_RUN_STATUS_T,DateTime_F,String_F,DateTime_T,AutoC.Actor_T,DateTime_T,AutoC.Actor_T
+SHOW,SHOW,SHOW,,,HIDE,HIDE,HIDE,HIDE

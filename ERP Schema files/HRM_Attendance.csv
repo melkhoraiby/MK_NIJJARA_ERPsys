@@ -1,0 +1,5 @@
+ATT_ID,EMP_ID,ATT_Date,CheckIn_At,CheckOut_At,Late_Minutes,EarlyLeave_Minutes,Absence_Flag,ATT_Status,Notes,Created_At,Created_By,Updated_At,Updated_By
+كود الحضور,كود الموظف,تاريخ اليوم,وقت الدخول,وقت الخروج,دقائق تأخير,دقائق انصراف مبكر,غياب,حالة السجل,ملاحظات,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+الحضور,الحضور,الحضور,الحضور,الحضور,اشتقاقات,اشتقاقات,اشتقاقات,الحالة,ملاحظات,النظام,النظام,النظام,النظام
+AutoG.ATT_T,"Search|HRM_Employees.(EMP_ID, EMP_Name_AR, EMP_Name_EN)_T",Date_T,DateTime_F,DateTime_F,Number_F,Number_F,Boolean_F,Dropdown|DDL_ATT_STATUS_T,String_F,DateTime_T,AutoC.Actor_T,DateTime_T,AutoC.Actor_T
+SHOW,SHOW,SHOW,SHOW,SHOW,,,,SHOW,,HIDE,HIDE,HIDE,HIDE

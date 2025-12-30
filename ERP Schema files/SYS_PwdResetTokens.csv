@@ -1,0 +1,5 @@
+PRT_ID,USR_ID,USR_Email,Token_Hash,Token_Status,Issued_At,Expires_At,Verified_At,Consumed_At,Request_Source,Request_IP,Notes,Token_ID,Is_Used,Used_At,Request_Device,Created_At,Created_By,Updated_At,Updated_By
+معرّف الطلب,معرّف المستخدم,البريد الإلكتروني,هاش التوكن,حالة التوكن,تاريخ الإصدار,تاريخ الانتهاء,تاريخ التحقق,تاريخ الاستخدام,مصدر الطلب,IP الطلب,ملاحظات,,,,,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+الهوية,المستخدم,المستخدم,الأمان,الأمان,التوقيت,التوقيت,التوقيت,التوقيت,تفاصيل,تفاصيل,ملاحظات,,,,,سجلات النظام,سجلات النظام,سجلات النظام,سجلات النظام
+AutoG.PRT_T,Search|SYS_Users_T,AutoP.SYS_Users.USR_Email_T,String_T,Dropdown|DDL_TOKEN_STATUS_T,DateTime_T,DateTime_T,DateTime_F,DateTime_F,Dropdown|DDL_RESET_SOURCE_F,String_F,String_F,String_F,String_F,String_F,String_F,DateTime_T,AutoC.Actor_T,DateTime_F,AutoC.Actor_F
+HIDE,SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,HIDE,HIDE,SHOW,HIDE,HIDE,,,,,HIDE,HIDE,HIDE,HIDE

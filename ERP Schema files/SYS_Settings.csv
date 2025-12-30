@@ -1,0 +1,5 @@
+SET_Key,SET_Value,SET_Type,SET_Desc,Notes,Created_At,Created_By,Updated_At,Updated_By
+مفتاح الإعداد,القيمة,نوع القيمة,وصف الإعداد,ملاحظات,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+إعدادات النظام,إعدادات النظام,إعدادات النظام,إعدادات النظام,ملاحظات,النظام,النظام,النظام,النظام
+String_T,String_T,Dropdown|DDL_SETTING_TYPE_T,String_F,String_F,DateTime_T,AutoC.Actor_T,DateTime_T,AutoC.Actor_T
+SHOW,SHOW,SHOW,,,HIDE,HIDE,HIDE,HIDE

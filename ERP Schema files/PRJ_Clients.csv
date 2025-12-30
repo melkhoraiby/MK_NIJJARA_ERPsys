@@ -1,0 +1,8 @@
+CLI_ID,CLI_Name_EN,CLI_Name_AR,CLI_Phone,CLI_Email,CLI_Address,CLI_Type,CLI_Status,Created_At,Created_By,Updated_At,Updated_By
+معرّف العميل,اسم العميل (إنجليزي),اسم العميل (عربي),رقم الهاتف,البريد الإلكتروني,العنوان,نوع العميل,حالة العميل,تاريخ الإنشاء,بواسطة,تاريخ التحديث,بواسطة
+بيانات أساسية,بيانات أساسية,بيانات أساسية,بيانات الاتصال,بيانات الاتصال,بيانات الاتصال,بيانات أساسية,بيانات أساسية,,,,
+AutoG.CLI_T,String_T,String_T,String_T,Email_F,Text_F,Dropdown|DDL_CLIENT_TYPE_T,Dropdown|DDL_STATUS_T,,,,
+SHOW,SHOW,SHOW,SHOW,SHOW,,SHOW,SHOW,,,,
+CLI-001,Ahmed Hassan,أحمد حسن,1047128536,ahmed.hassan@gmail.com,57 Avenue Sheikh Zayed,فرد,غير نشط,Thu Dec 25 2025 12:10:49 GMT+0200 (Eastern European Standard Time),m.elkhoraiby@gmail.com,Sun Dec 28 2025 02:36:48 GMT+0200 (Eastern European Standard Time),m.elkhoraiby@gmail.com
+CLI-002,Mohamed Ali,محمد علي,1153920184,mohamed.ali@gmail.com,30 Rd Maadi,شركة,محظور,Sun Dec 31 1899 00:00:00 GMT+0205 (Eastern European Standard Time),m.elkhoraiby@gmail.com,Mon Dec 29 2025 02:36:49 GMT+0200 (Eastern European Standard Time),
+CLI-003,Mahmoud El-Sayed,محمود السيد,1284759201,mahmoud.el-sayed@gmail.com,12 Street Downtown,فرد,نشط,Sun Dec 31 1899 00:00:00 GMT+0205 (Eastern European Standard Time),m.elkhoraiby@gmail.com,Tue Dec 30 2025 02:36:49 GMT+0200 (Eastern European Standard Time),

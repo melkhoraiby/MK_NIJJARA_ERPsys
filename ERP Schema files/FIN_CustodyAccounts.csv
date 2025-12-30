@@ -1,0 +1,5 @@
+ACCT_ID,EMP_ID,Current_Balance,ACCT_Status,Notes,Created_At,Created_By,Updated_At,Updated_By
+كود العهدة,كود الموظف,الرصيد الحالي,حالة العهدة,ملاحظات,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+العهد,العهد,أرصدة,الحالة,ملاحظات,النظام,النظام,النظام,النظام
+AutoG.CACC_T,"Search|HRM_Employees.(EMP_ID, EMP_Name_AR, EMP_Name_EN)_T",Number_F,Dropdown|DDL_CUSTODY_STATUS_T,String_F,DateTime_T,AutoC.Actor_T,DateTime_T,AutoC.Actor_T
+SHOW,SHOW,SHOW,SHOW,,HIDE,HIDE,HIDE,HIDE

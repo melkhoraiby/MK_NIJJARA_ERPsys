@@ -1,0 +1,11 @@
+ROLE_ID,ROLE_Name_EN,ROLE_Name_AR,ROLE_Category,ROLE_Scope,ROLE_IsActive,ROLE_Priority,ROLE_Notes,Created_At,Created_By,Updated_At,Updated_By
+معرّف الدور,اسم الدور (إنجليزي),اسم الدور (عربي),تصنيف الدور,نطاق الدور,نشط؟,أولوية,ملاحظات,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+الهوية,الهوية,الهوية,تصنيف,تصنيف,تصنيف,تصنيف,ملاحظات,سجلات النظام,سجلات النظام,سجلات النظام,سجلات النظام
+AutoG.ROLE_T,String_T,String_T,Dropdown|DDL_ROLE_CATEGORY_T,Dropdown|DDL_SCOPE_LEVEL_T,Boolean_T,Number_F,String_F,DateTime_T,AutoC.Actor_T,DateTime_F,AutoC.Actor_F
+SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,HIDE,HIDE,HIDE,HIDE,HIDE,HIDE
+ROLE_0001,Super Admin,مدير النظام العام,ADMIN,ALL_MODULES,true,100,صلاحيات كاملة,,,,
+ROLE_0002,System Admin,مسؤول إدارة النظام,SYS,ALL_MODULES,true,90,إدارة المستخدمين والإعدادات,,,,
+ROLE_0003,HR Manager,مدير الموارد البشرية,HRM,MODULE,true,70,صلاحيات الموارد البشرية,,,,
+ROLE_0004,Finance Manager,مدير المالية,FIN,MODULE,true,70,صلاحيات المالية,,,,
+ROLE_0005,Projects Manager,مدير المشاريع,PRJ,MODULE,true,70,صلاحيات المشاريع,,,,
+ROLE_0006,Viewer,مُشاهد فقط,GEN,ALL_MODULES,true,10,عرض فقط,,,,

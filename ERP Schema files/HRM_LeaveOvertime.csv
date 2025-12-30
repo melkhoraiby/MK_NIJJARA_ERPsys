@@ -1,0 +1,5 @@
+REQ_ID,EMP_ID,REQ_Type,Start_At,End_At,Hours,Reason,REQ_Status,Approved_By,Approved_At,Notes,Created_At,Created_By,Updated_At,Updated_By
+كود الطلب,كود الموظف,نوع الطلب,من,إلى,ساعات,السبب,حالة الطلب,اعتماد بواسطة,وقت الاعتماد,ملاحظات,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+الطلبات,الطلبات,الطلبات,الطلبات,الطلبات,تفاصيل,تفاصيل,الحالة,الاعتماد,الاعتماد,ملاحظات,النظام,النظام,النظام,النظام
+AutoG.REQ_T,"Search|HRM_Employees.(EMP_ID, EMP_Name_AR, EMP_Name_EN)_T",Dropdown|DDL_REQ_TYPE_T,DateTime_T,DateTime_T,Number_F,String_F,Dropdown|DDL_REQ_STATUS_T,"Search|SYS_Users.(USR_ID, USR_Username)_F",DateTime_F,String_F,DateTime_T,AutoC.Actor_T,DateTime_T,AutoC.Actor_T
+SHOW,SHOW,SHOW,SHOW,SHOW,,,SHOW,SHOW,,HIDE,HIDE,HIDE,HIDE,HIDE

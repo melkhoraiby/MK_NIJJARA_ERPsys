@@ -1,0 +1,5 @@
+VIO_ID,EMP_ID,VIO_Date,VIO_Type,Severity,Occurrence_Index,Deduction_Mode,Deduction_Value,VIO_Status,Confirmed_By,Confirmed_At,Notes,Created_At,Created_By,Updated_At,Updated_By
+كود المخالفة,كود الموظف,تاريخ المخالفة,نوع المخالفة,الخطورة,رقم التكرار,طريقة الخصم,قيمة الخصم,حالة المخالفة,تأكيد بواسطة,وقت التأكيد,ملاحظات,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+المخالفات,المخالفات,المخالفات,المخالفات,المخالفات,اشتقاقات,الخصم,الخصم,الحالة,التأكيد,التأكيد,ملاحظات,النظام,النظام,النظام,النظام
+AutoG.VIO_T,"Search|HRM_Employees.(EMP_ID, EMP_Name_AR, EMP_Name_EN)_T",Date_T,Dropdown|DDL_VIO_TYPE_T,Dropdown|DDL_SEVERITY_T,Number_F,Dropdown|DDL_DED_MODE_T,Number_F,Dropdown|DDL_VIO_STATUS_T,"Search|SYS_Users.(USR_ID, USR_Username)_F",DateTime_F,String_F,DateTime_T,AutoC.Actor_T,DateTime_T,AutoC.Actor_T
+SHOW,SHOW,SHOW,SHOW,SHOW,,,,SHOW,SHOW,,HIDE,HIDE,HIDE,HIDE,HIDE

@@ -1,0 +1,6 @@
+# Ignore documentation and schema files
+Project Documents/**
+ERP Schema files/**
+*.md
+.git/**
+.venv/**

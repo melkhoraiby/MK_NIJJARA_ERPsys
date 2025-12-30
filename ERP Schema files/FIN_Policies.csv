@@ -1,0 +1,5 @@
+POL_ID,POL_Group,Value_JSON,POL_Status,Notes,Created_At,Created_By,Updated_At,Updated_By
+كود السياسة,مجموعة السياسة,القيمة JSON,حالة السياسة,ملاحظات,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+السياسات,السياسات,السياسات,الحالة,ملاحظات,النظام,النظام,النظام,النظام
+AutoG.POL_T,String_T,String_T,Dropdown|DDL_POLICY_STATUS_T,String_F,DateTime_T,AutoC.Actor_T,DateTime_T,AutoC.Actor_T
+SHOW,SHOW,,SHOW,,HIDE,HIDE,HIDE,HIDE

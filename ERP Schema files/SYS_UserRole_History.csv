@@ -1,0 +1,5 @@
+URH_ID,USR_ID,Old_ROLE_ID,New_ROLE_ID,Changed_At,Changed_By_USR_ID,Changed_By_Username,Reason,Created_At,Created_By
+معرّف السجل,معرّف المستخدم,الدور القديم,الدور الجديد,وقت التغيير,تم التغيير بواسطة (ID),تم التغيير بواسطة (اسم),سبب التغيير,تاريخ الإنشاء,تم الإنشاء بواسطة
+الهوية,المستخدم,التغيير,التغيير,التوقيت,المنفذ,المنفذ,ملاحظات,سجلات النظام,سجلات النظام
+AutoG.URH_T,Search|SYS_Users_T,DynamicDD|SYS_Roles_F,DynamicDD|SYS_Roles_T,DateTime_T,Search|SYS_Users_T,AutoP.SYS_Users.USR_Username_T,String_F,DateTime_T,AutoC.Actor_T
+HIDE,SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,HIDE,HIDE,HIDE

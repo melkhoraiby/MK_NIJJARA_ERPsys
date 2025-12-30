@@ -1,0 +1,5 @@
+Line_ID,Run_ID,EMP_ID,Basic_Salary,OT_Amount,Bonus_Amount,Deduction_Amount,Advance_Settlement_Amount,Net_Pay,Breakdown_JSON,Line_Status,Created_At,Created_By,Updated_At,Updated_By
+كود السطر,كود المسير,كود الموظف,الراتب الأساسي,الإضافي,مكافآت,خصومات,تسوية سلف,صافي المرتب,تفاصيل JSON,حالة السطر,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+المرتبات,ربط,الموظف,المدخلات,المدخلات,المدخلات,الخصومات,الخصومات,الناتج,التدقيق,الحالة,النظام,النظام,النظام,النظام
+AutoG.PRLN_T,"Search|FIN_PayrollRuns.(Run_ID, Period_Month)_T","Search|HRM_Employees.(EMP_ID, EMP_Name_AR, EMP_Name_EN)_T",Number_F,Number_F,Number_F,Number_F,Number_F,Number_F,String_F,Dropdown|DDL_PAYROLL_LINE_STATUS_T,DateTime_T,AutoC.Actor_T,DateTime_T,AutoC.Actor_T
+SHOW,SHOW,SHOW,SHOW,,,,,SHOW,,SHOW,HIDE,HIDE,HIDE,HIDE

@@ -1,0 +1,5 @@
+ADV_ID,EMP_ID,Adv_Amount,Total_Settled,Balance_Amount,Monthly_Settlement_Amount,Settlement_Period_Months,ADV_Status,Notes,Created_At,Created_By,Updated_At,Updated_By
+كود السلفة,كود الموظف,مبلغ السلفة,إجمالي المسدد,الرصيد,قسط شهري,عدد الشهور,حالة السلفة,ملاحظات,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+السلف,السلف,مبالغ,مبالغ,مبالغ,شروط,شروط,الحالة,ملاحظات,النظام,النظام,النظام,النظام
+AutoG.ADV_T,"Search|HRM_Employees.(EMP_ID, EMP_Name_AR, EMP_Name_EN)_T",Number_T,Number_F,Number_F,Number_F,Number_F,Dropdown|DDL_ADV_STATUS_T,String_F,DateTime_T,AutoC.Actor_T,DateTime_T,AutoC.Actor_T
+SHOW,SHOW,SHOW,,SHOW,,,SHOW,,HIDE,HIDE,HIDE,HIDE

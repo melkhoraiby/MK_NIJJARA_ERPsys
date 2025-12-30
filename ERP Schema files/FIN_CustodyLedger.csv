@@ -1,0 +1,5 @@
+Entry_ID,ACCT_ID,TXN_Type,TXN_Date,Amount,Bal_Before,Bal_After,Ref_Type,Ref_ID,Notes,Created_At,Created_By,Updated_At,Updated_By
+كود القيد,كود العهدة,نوع العملية,تاريخ العملية,المبلغ,رصيد قبل,رصيد بعد,نوع المرجع,رقم المرجع,ملاحظات,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+دفتر العهد,ربط,دفتر العهد,دفتر العهد,دفتر العهد,أرصدة,أرصدة,مرجع,مرجع,ملاحظات,النظام,النظام,النظام,النظام
+AutoG.CLED_T,"Search|FIN_CustodyAccounts.(ACCT_ID, EMP_ID)_T",Dropdown|DDL_CUSTODY_TXN_TYPE_T,Date_T,Number_T,Number_F,Number_F,String_F,String_F,String_F,DateTime_T,AutoC.Actor_T,DateTime_T,AutoC.Actor_T
+SHOW,SHOW,SHOW,SHOW,SHOW,,SHOW,,,,HIDE,HIDE,HIDE,HIDE

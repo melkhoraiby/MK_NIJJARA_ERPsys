@@ -1,0 +1,5 @@
+PLAN_ID,PRJ_ID,Plan_Start,Plan_End,Plan_Budget,Plan_Status,Notes,Created_At,Created_By,Updated_At,Updated_By
+كود الخطة,كود المشروع,بداية الخطة,نهاية الخطة,ميزانية الخطة,حالة الخطة,ملاحظات,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+خطط المشاريع,المشروع,خطط المشاريع,خطط المشاريع,خطط المشاريع,الحالة,ملاحظات,النظام,النظام,النظام,النظام
+AutoG.PLAN_T,"Search|PRJ_Projects.(PRJ_ID, PRJ_Name_AR, PRJ_Name_EN)_T",Date_T,Date_F,Number_F,Dropdown|DDL_PLAN_STATUS_T,String_F,DateTime_T,AutoC.Actor_T,DateTime_T,AutoC.Actor_T
+SHOW,SHOW,SHOW,,SHOW,SHOW,,HIDE,HIDE,HIDE,HIDE

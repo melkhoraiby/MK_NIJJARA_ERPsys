@@ -1,0 +1,5 @@
+CTRF_ID,Sender_EMP_ID,Receiver_EMP_ID,Amount,TRF_Status,Requested_At,Accepted_At,Notes,Created_At,Created_By,Updated_At,Updated_By
+كود التحويل,مرسل,مستلم,المبلغ,حالة التحويل,وقت الطلب,وقت القبول,ملاحظات,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+تحويلات العهد,الأطراف,الأطراف,تحويلات العهد,الحالة,تحويلات العهد,تحويلات العهد,ملاحظات,النظام,النظام,النظام,النظام
+AutoG.CTRF_T,"Search|HRM_Employees.(EMP_ID, EMP_Name_AR, EMP_Name_EN)_T","Search|HRM_Employees.(EMP_ID, EMP_Name_AR, EMP_Name_EN)_T",Number_T,Dropdown|DDL_TRF_STATUS_T,DateTime_T,DateTime_F,String_F,DateTime_T,AutoC.Actor_T,DateTime_T,AutoC.Actor_T
+SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,,,HIDE,HIDE,HIDE,HIDE

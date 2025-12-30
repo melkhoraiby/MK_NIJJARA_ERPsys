@@ -1,0 +1,9 @@
+Doc_ID,Entity_Name,Entity_ID,Doc_Type_ID,File_Type,File_URL,File_Name,File_Size_kb,Created_At,Created_By,Updated_At,Updated_By
+معرّف المستند,اسم الكيان,معرّف الكيان,معرّف  نوع المستند,نوع الملف,رابط الملف,اسم الملف,الحجم KB,تاريخ الإنشاء,تم الإنشاء بواسطة,تاريخ التحديث,تم التحديث بواسطة
+خاص بالمرفقات,خاص بالمرفقات,خاص بالمرفقات,خاص بالمرفقات,خاص بالمرفقات,خاص بالمرفقات,خاص بالمرفقات,خاص بالمرفقات,سجلات النظام,سجلات النظام,سجلات النظام,سجلات النظام
+AutoG.DOC_T,String_T,AutoG.ENT_T,AutoG.DOCTYP_T,String_T,String_T,String_T,String_T,DateTime_T,AutoC.Actor_T,DateTime_F,AutoC.Actor_F
+SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,SHOW,SHOW
+DOC-001,HRM_Employees,EMP-013,,image/jpeg,https://drive.google.com/file/d/1Ymf35X8Qf2gMvFLZcmY9Kwk1go2QEpbL/view?usp=drivesdk,test_1701017207087.jpg,942,Sun Dec 21 2025 11:51:55 GMT+0200 (Eastern European Standard Time),m.elkhoraiby@gmail.com,,
+DOC-002,PRJ_Clients,CLI-001,,image/png,https://drive.google.com/file/d/1JtTo-rr1rb7FB3rpkg1XxA_rQJ0EcfFj/view?usp=drivesdk,ماشي_Gemini_Generated_Image_bsnnmebsnnmebsnn.png,1540,Thu Dec 25 2025 12:10:44 GMT+0200 (Eastern European Standard Time),m.elkhoraiby@gmail.com,,
+DOC-003,PRJ_Projects,PRJ-001,,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,https://docs.google.com/spreadsheets/d/1WPb9Oig7bf0UhS2QEP1O5dfFsC1kjPB_/edit?usp=drivesdk&ouid=103504800725972589444&rtpof=true&sd=true,excel_END_Nijj_START (2).xlsx,615,Thu Dec 25 2025 12:49:28 GMT+0200 (Eastern European Standard Time),m.elkhoraiby@gmail.com,,
+DOC-004,FIN_DirectExpenses,DEXP-001,,text/csv,https://drive.google.com/file/d/1zVJShkVw4XXspGKRkPXe5HU-t3PHMb-Q/view?usp=drivesdk,DBUG_System.csv,1,Sun Dec 28 2025 02:32:42 GMT+0200 (Eastern European Standard Time),m.elkhoraiby@gmail.com,,
